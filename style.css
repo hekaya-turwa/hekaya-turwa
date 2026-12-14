@@ -1,828 +1,184 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap');
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-:root {
-    --background: #170d25;
-    --surface: #21152e;
-    --purple: #38204f;
-    --gold: #c5a46d;
-    --cream: #e8d8bb;
-    --muted: #b8a9c5;
-}
+    <title>حكاية تُروى | عوالم لا تنتهي</title>
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+    <meta name="description" content="حكاية تُروى، حيث يلتقي التراث العربي بعوالم الخيال والفانتازيا.">
 
-body {
-    background: var(--background);
-    color: var(--cream);
-    font-family: 'Cairo', sans-serif;
-}
+    <link rel="stylesheet" href="style.css">
+</head>
 
-/* Navigation */
+<body>
 
-.navbar {
-    height: 85px;
-    padding: 0 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: rgba(23, 13, 37, 0.96);
-    border-bottom: 1px solid rgba(197, 164, 109, 0.2);
-}
+    <header class="navbar">
+        <a href="#" class="logo">
+    <img src="hekaya-logo.png" alt="شعار حكاية تُروى">
+</a>
 
-.logo {
-    color: var(--gold);
-    font-family: 'Amiri', serif;
-    font-size: 30px;
-    font-weight: bold;
-    text-decoration: none;
-}
+        <nav class="nav-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#library">مكتبتي</a>
+            <a href="#about">عن الحكاية</a>
+       <a href="poetry.html">ديوان الشعر</a> </nav>
 
-.nav-links {
-    display: flex;
-    gap: 35px;
-}
+        <a href="#library" class="nav-button">
+            اكتشف الحكايات
+        </a>
+    </header>
 
-.nav-links a {
-    color: var(--cream);
-    text-decoration: none;
-    font-size: 14px;
-    transition: 0.3s;
-}
+<nav class="novel-nav">
+    <a href="#story">عن الرواية</a>
+    <a href="#characters">الشخصيات</a>
+    <a href="#kingdoms">الممالك</a>
+    <a href="#encyclopedia">الموسوعة</a>
+    <a href="#chapters">الفصول</a>
+</nav>
 
-.nav-links a:hover {
-    color: var(--gold);
-}
+    <main>
 
-.nav-button,
-.hero-button {
-    text-decoration: none;
-    color: var(--background);
-    background: var(--gold);
-    padding: 11px 24px;
-    border-radius: 5px;
-    font-weight: 700;
-    transition: 0.3s;
-}
+        <section class="hero" id="home">
 
-.nav-button:hover,
-.hero-button:hover {
-    background: var(--cream);
-    transform: translateY(-3px);
-}
+            <div class="hero-overlay"></div>
 
-/* Hero Section */
+            <div class="hero-content">
 
-.hero {
-    min-height: 650px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    overflow: hidden;
+                <span class="hero-label">
+                    من أرض الحكايات إلى عوالم الخيال
+                </span>
 
-    background:
-        radial-gradient(
-            ellipse at 50% 40%,
-            rgba(94, 52, 125, 0.4),
-            transparent 65%
-        ),
-        linear-gradient(
-            135deg,
-            #170d25,
-            #291638,
-            #170d25
-        );
-}
+                <h1>
+                    لكل حكاية عالم
+                    <br>
+                    ولكل عالم أسرار
+                </h1>
 
-.hero::before {
-    content: "✧";
-    position: absolute;
-    top: 12%;
-    right: 15%;
-    color: var(--gold);
-    font-size: 55px;
-    opacity: 0.6;
-}
+                <p>
+                    هنا تبدأ الرحلة...
+                    حيث تنبض الأساطير بالحياة،
+                    وتُكتب حكايات تتجاوز حدود الخيال.
+                </p>
 
-.hero::after {
-    content: "✦";
-    position: absolute;
-    bottom: 20%;
-    left: 13%;
-    color: var(--gold);
-    font-size: 35px;
-    opacity: 0.5;
-}
+                <a href="#library" class="hero-button">
+                    ابدأ رحلتك
+                </a>
 
-.hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 750px;
-    padding: 40px 20px;
-}
+            </div>
 
-.hero-label {
-    color: var(--gold);
-    font-size: 15px;
-    letter-spacing: 2px;
-}
+            <div class="hero-decoration">
+                ✦
+            </div>
 
-.hero h1 {
-    font-family: 'Amiri', serif;
-    font-size: clamp(40px, 6vw, 70px);
-    line-height: 1.5;
-    margin: 25px 0;
-    color: var(--cream);
-}
+            <span class="hero-bottom-text">
+                حكايات من الماضي، وعوالم من الخيال
+            </span>
 
-.hero p {
-    color: var(--muted);
-    font-size: 17px;
-    line-height: 2.2;
-    margin-bottom: 35px;
-}
+        </section>
 
-.hero-button {
-    display: inline-block;
-    padding: 14px 38px;
-}
+        <section class="library-section" id="library">
 
-.hero-decoration {
-    position: absolute;
-    color: var(--gold);
-    font-size: 200px;
-    opacity: 0.04;
-}
+            <div class="section-heading">
+                <span>اكتشف عوالمنا</span>
+                <h2>مكتبة الحكايات</h2>
+                <p>
+                    لكل رواية عالم ينتظر من يكتشفه
+                </p>
+            </div>
 
-.hero-bottom-text {
-    position: absolute;
-    bottom: 25px;
-    color: var(--gold);
-    font-size: 12px;
-    letter-spacing: 2px;
-}
+            <div class="empty-library">
+                <span class="library-icon">✧</span>
+                <h3>هنا تولد الحكايات</h3>
+                <p>
+                    ستجد هنا رواياتي وعوالمي الخيالية قريبًا
+                </p>
+            </div>
 
-/* Library */
+        </section>
+<section class="poetry-section" id="poetry">
 
-.library-section {
-    padding: 100px 8%;
-    text-align: center;
-    background: #1c1228;
-}
+    <div class="section-heading">
+        <span>عالم الكلمات</span>
+        <h2>ديوان حكاية تُروى</h2>
+        <p>هنا للكلمات أرواح، وللأبيات حكايات</p>
+    </div>
 
-.section-heading span,
-.about-section span {
-    color: var(--gold);
-    font-size: 14px;
-}
+    <div class="poetry-card">
+        <span class="poetry-icon">✧</span>
+        <h3>حين يتحدث الشعر</h3>
+        <p>مساحة للأبيات التي تلامس الروح وتبقى في الذاكرة</p>
+        <a href="poetry.html" class="poetry-button">
+            اكتشف الديوان
+        </a>
+    </div>
 
-.section-heading h2 {
-    font-family: 'Amiri', serif;
-    font-size: 42px;
-    margin: 12px 0;
-}
+</section>
+        <section class="about-section" id="about">
 
-.section-heading p {
-    color: var(--muted);
-}
+            <span>حكاية تُروى</span>
 
-.empty-library {
-    margin: 55px auto 0;
-    max-width: 550px;
-    padding: 55px 20px;
-    border: 1px solid rgba(197, 164, 109, 0.25);
-    border-radius: 12px;
-    background: rgba(56, 32, 79, 0.18);
-}
+            <h2>
+                ليست مجرد كلمات...
+                <br>
+                بل عوالم تستحق أن تعاش
+            </h2>
 
-.library-icon {
-    display: block;
-    color: var(--gold);
-    font-size: 45px;
-    margin-bottom: 15px;
-}
+            <p>
+                مساحة تجمع سحر الحكايات العربية
+                وروح الفانتازيا في مكان واحد.
+            </p>
 
-.empty-library h3 {
-    font-family: 'Amiri', serif;
-    font-size: 27px;
-    margin-bottom: 12px;
-}
+        </section> 
+<!-- مكتبة الحكايات -->
+<section class="library" id="library">
 
-.empty-library p {
-    color: var(--muted);
-    font-size: 14px;
-}
+    <div class="section-heading">
+        <span>✦ عوالم تنتظر اكتشافك ✦</span>
+        <h2>مكتبة الحكايات</h2>
+        <p>اختر حكايتك، ودع الخيال يقودك</p>
+    </div>
 
-/* About */
+    <div class="story-grid">
 
-.about-section {
-    padding: 100px 20px;
-    text-align: center;
-    background:
-        radial-gradient(
-            circle at center,
-            rgba(87, 49, 111, 0.3),
-            transparent 70%
-        );
-}
-
-.about-section h2 {
-    font-family: 'Amiri', serif;
-    font-size: 38px;
-    line-height: 1.8;
-    margin: 20px 0;
-}
-
-.about-section p {
-    color: var(--muted);
-    line-height: 2;
-}
+        <article class="story-card qaswara-card">
+    <div class="story-cover">
+        <img src="qaswara-cover.png" alt="غلاف رواية قسورة">
+    </div>
+            <div class="story-info">
+                <span class="story-category">فانتازيا</span>
+               
+                <p>رحلة إلى عالم تخفي ممالكه أسرارا عظيمة</p>
+                <a href="qaswara.html" class="story-link">اكتشف الحكاية ←</a>
+            </div>
+        </>
  
-/* Footer */
-
-.footer {
-    padding: 30px 15px;
-    text-align: center;
-    background: #11091a;
-    border-top: 1px solid rgba(197, 164, 109, 0.2);
-}
-
-.footer p {
-    color: var(--cream);
-    margin-bottom: 8px;
-}
-
-.footer span {
-    color: var(--gold);
-    font-size: 12px;
-}
-
-/* Mobile */
-
-@media (max-width: 700px) {
-
-    .navbar {
-        height: auto;
-        min-height: 75px;
-        padding: 12px 5%;
-        flex-wrap: wrap;
-        gap: 12px;
-    }
-
-    .logo {
-        font-size: 25px;
-    }
-
-    .nav-links {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        gap: 25px;
-    }
-
-    .nav-links a {
-        font-size: 12px;
-    }
-
-    .nav-button {
-        font-size: 11px;
-        padding: 9px 13px;
-    }
-
-    .hero {
-        min-height: 580px;
-    }
-
-    .hero h1 {
-        font-size: 43px;
-    }
-
-    .hero p {
-        font-size: 14px;
-    }
-
-    .library-section {
-        padding: 75px 6%;
-    }
-
-    .section-heading h2 {
-        font-size: 34px;
-    }
-
-    .about-section h2 {
-        font-size: 30px;
-    }
-}
-
-/* Saudi Fantasy Decoration */
-
-body {
-    position: relative;
-    isolation: isolate;
-}
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 0;
-    opacity: 0.10;
-
-    background-image:
-        linear-gradient(45deg,
-        transparent 45%,
-        #c49a55 48%,
-        transparent 51%),
-        linear-gradient(-45deg,
-        transparent 45%,
-        #c49a55 48%,
-        transparent 51%);
-
-    background-size: 38px 38px;
-    mask-image: linear-gradient(
-        to right,
-        black,
-        transparent 25%,
-        transparent 75%,
-        black
-    );
-}
-
-body > * {
-    position: relative;
-    z-index: 1;
-}
-
-/* Magical golden atmosphere */
-
-body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 0;
-
-    background:
-        radial-gradient(
-            circle at 15% 25%,
-            rgba(196,154,85,0.10),
-            transparent 25%
-        ),
-        radial-gradient(
-            circle at 85% 75%,
-            rgba(120,60,180,0.12),
-            transparent 30%
-        );
-}
-
-/* Magical Stars */
-
-@keyframes magicalGlow {
-    0%, 100% {
-        opacity: 0.25;
-        transform: scale(0.8) rotate(0deg);
-    }
-
-    50% {
-        opacity: 1;
-        transform: scale(1.2) rotate(45deg);
-    }
-}
-
-body {
-    overflow-x: hidden;
-}
-
-body::before {
-    animation: magicalGlow 6s ease-in-out infinite;
-}
-
-/* Golden magical buttons */
-
-button, a {
-    transition: all 0.35s ease;
-}
-
-button:hover, a:hover {
-    color: #f5dfad;
-    filter: drop-shadow(0 0 8px #c49a55);
-}
-
-/* خلفية عالم حكاية تروى */
-/* خلفية عالم حكاية تروى */
-.hero {
-    background-image:
-        linear-gradient(
-            rgba(20, 0, 35, 0.25),
-            rgba(20, 0, 35, 0.35)
-        ),
-        url("hero-bg.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-/* ===== مكتبة حكاية تروى ===== */
-
-.library {
-    padding: 100px 7%;
-    background:
-        linear-gradient(
-            180deg,
-            #100019,
-            #1b0629,
-            #100019
-        );
-    direction: rtl;
-}
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 55px;
-}
-
-.section-heading span {
-    color: #c49a55;
-    letter-spacing: 2px;
-    font-size: 14px;
-}
-
-.section-heading h2 {
-    color: #f5dfb5;
-    font-size: 38px;
-    margin: 18px 0;
-}
-
-.section-heading p {
-    color: #b9a9c2;
-    font-size: 16px;
-}
-
-.story-grid {
-    display: grid;
-    grid-template-columns:
-        repeat(3, minmax(0, 1fr));
-    gap: 28px;
-    max-width: 1150px;
-    margin: auto;
-}
-
-.story-card {
-    background: #21102e;
-    border: 1px solid #76502f;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: 0.4s ease;
-}
-
-.story-card:hover {
-    transform: translateY(-10px);
-    border-color: #e4b86e;
-    box-shadow: 0 15px 35px #0008;
-}
-
-.story-cover {
-    height: 280px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 65px;
-    color: #f5d49a;
-    border-bottom: 1px solid #76502f;
-}
-.story-cover img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-}
-.cover-one {
-    background:
-        radial-gradient(circle, #633b79, #1a0929 75%);
-}
-
-.cover-two {
-    background:
-        radial-gradient(circle, #453d78, #100d25 75%);
-}
-
-.cover-three {
-    background:
-        radial-gradient(circle, #82502d, #21101c 75%);
-}
-
-.story-info {
-    padding: 25px;
-}
-
-.story-category {
-    color: #d5aa69;
-    font-size: 13px;
-}
-
-.story-info h3 {
-    color: #f5dfb5;
-    font-size: 21px;
-    margin: 12px 0;
-}
-
-.story-info p {
-    color: #b9a9c2;
-    line-height: 1.9;
-    font-size: 14px;
-}
-
-.story-link {
-    display: inline-block;
-    margin-top: 15px;
-    color: #e5bb76;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.story-link:hover {
-    color: #fff0c9;
-}
-
-/* توافق مع شاشات الجوال */
-
-@media (max-width: 768px) {
-    .story-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .section-heading h2 {
-        font-size: 29px;
-    }
-
-    .library {
-        padding: 65px 6%;
-    }
-} /* ديوان حكاية تروى */
-
-.poetry-section {
-    position: relative;
-    padding: 100px 6%;
-    text-align: center;
-    overflow: hidden;
-    background: linear-gradient(180deg, #1b1024, #24132f, #1b1024);
-}
-
-.poetry-section .section-heading {
-    position: relative;
-    z-index: 2;
-    margin-bottom: 55px;
-}
-
-.poetry-section .section-heading span {
-    color: #c9a66b;
-    letter-spacing: 2px;
-}
-
-.poetry-section .section-heading h2 {
-    color: #f3dfb5;
-    font-size: 38px;
-    margin: 18px 0;
-}
-
-.poetry-section .section-heading p {
-    color: #c5b4ce;
-    font-size: 17px;
-}
-
-.poetry-card {
-    position: relative;
-    z-index: 2;
-    max-width: 650px;
-    margin: 0 auto;
-    padding: 55px 25px;
-    background: linear-gradient(145deg, #2b1938, #1d1028);
-    border: 1px solid rgba(201, 166, 107, 0.35);
-    border-radius: 18px;
-    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
-    text-align: center;
-    transition: 0.4s ease;
-}
-
-.poetry-card:hover {
-    transform: translateY(-7px);
-    border-color: #c9a66b;
-    box-shadow: 0 18px 45px rgba(201, 166, 107, 0.12);
-}
-
-.poetry-icon {
-    display: block;
-    color: #d5b477;
-    font-size: 42px;
-    margin-bottom: 20px;
-}
-
-.poetry-card h3 {
-    color: #f3dfb5;
-    font-size: 27px;
-    margin-bottom: 15px;
-}
-
-.poetry-card p {
-    color: #c5b4ce;
-    font-size: 16px;
-    line-height: 1.9;
-    margin-bottom: 28px;
-}
-
-.poetry-button {
-    display: inline-block;
-    padding: 13px 35px;
-    background: #c9a66b;
-    color: #211329;
-    text-decoration: none;
-    border-radius: 8px;
-    transition: 0.3s ease;
-}
-
-.poetry-button:hover {
-    background: #e2c58e;
-    transform: translateY(-3px);
-}
-
-/* Saudi Heritage Navigation */
-.novel-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 30px;
-    padding: 16px 20px;
-    background: linear-gradient(90deg, #1b1028, #30203a, #1b1028);
-    border-top: 1px solid rgba(201, 166, 107, 0.35);
-    border-bottom: 2px solid #c9a66b;
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.25);
-}
-
-.novel-nav a {
-    color: #e8d6b5;
-    text-decoration: none;
-    font-size: 15px;
-    transition: 0.3s ease;
-}
-
-.novel-nav a:hover {
-    color: #d9b56f;
-    transform: translateY(-2px);
-}
-
-/* Najdi Traditional Door Ornaments */
-.novel-nav::before,
-.novel-nav::after {
-    content: "۞";
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 42px;
-    height: 42px;
-    color: #d8b56e;
-    font-size: 29px;
-    border: 3px double #c9a66b;
-    outline: 1px solid rgba(201, 166, 107, 0.45);
-    outline-offset: 3px;
-    background:
-        repeating-linear-gradient(
-            45deg,
-            rgba(201, 166, 107, 0.12) 0 2px,
-            transparent 2px 6px
-        );
-    box-shadow: 0 0 12px rgba(201, 166, 107, 0.15);
-}
-
-@media (max-width: 768px) {
-    .novel-nav::before,
-    .novel-nav::after {
-        display: none;
-    }
-}
-
-/* Hekaya Najdi Royal Logo */
-.logo {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 10px 20px;
-    border: 3px double #c9a66b;
-    outline: 1px solid rgba(201, 166, 107, 0.4);
-    outline-offset: 4px;
-    background:
-        repeating-linear-gradient(
-            45deg,
-            rgba(201, 166, 107, 0.07) 0 2px,
-            transparent 2px 7px
-        );
-    color: #e5c98f;
-    text-shadow: 0 0 12px rgba(201, 166, 107, 0.35);
-    transition: 0.3s ease;
-}
-
-.logo::before {
-    content: "۞";
-    margin-left: 10px;
-    color: #d9b56f;
-    font-size: 20px;
-}
-
-.logo:hover {
-    border-color: #f0d69b;
-    box-shadow: 0 0 18px rgba(201, 166, 107, 0.2);
-}
-.logo {
-    display: flex;
-    align-items: center;
-}
-
-.logo img {
-    width: 190px;
-    height: 65px;
-    object-fit: contain;
-    display: block;
-} 
-/* تحسين تصميم الجوال */
-@media (max-width: 768px) {
-
-    .navbar {
-        height: auto;
-        min-height: 75px;
-        padding: 12px 15px;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .logo {
-        margin: auto;
-    }
-
-    .logo img {
-        width: 155px;
-        height: 58px;
-        object-fit: contain;
-    }
-
-    .nav-links {
-        width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 12px 20px;
-    }
-
-    .nav-links a {
-        font-size: 13px;
-    }
-
-    .nav-button {
-        margin: auto;
-        padding: 10px 18px;
-        font-size: 13px;
-    }
-
-    .novel-nav {
-        height: auto;
-        padding: 15px 10px;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px 22px;
-    }
-
-    .novel-nav a {
-        font-size: 14px;
-    }
-
-    .hero {
-        min-height: 650px;
-        height: auto;
-        padding: 70px 15px 55px;
-        background-position: center;
-    }
-
-    .hero-content {
-        width: 100%;
-        max-width: 100%;
-        padding: 15px;
-    }
-
-    .hero-content h1 {
-        font-size: clamp(34px, 9vw, 48px);
-        line-height: 1.6;
-    }
-
-    .hero-content p {
-        font-size: 15px;
-        line-height: 2;
-    }
-}
+<article class="story-card">
+    <div class="story-cover">
+        <img src="The Last of the Queens.png" alt="التاج الفارغ على العرش">
+    </div>
+    <div class="story-info">
+        <span class="story-category">رواية تاريخية</span>
+        <p>آخر الملكات – حكاية عن العرش والحق الذي لا يموت.</p>
+        <a href="last-of-the-queens.html" class="story-link">اكتشف الحكاية ←</a>
+    </div>
+</article>
+
+        
+
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <p>حكاية تُروى © 2026</p>
+        <span>كل حكاية تستحق أن تُروى</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+</article>
