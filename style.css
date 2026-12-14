@@ -843,3 +843,62 @@ button:hover, a:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* تحسين واجهة حكاية تُروى على الجوال */
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 820px;
+        padding: 80px 20px 45px;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .hero-label {
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+        line-height: 1.6;
+        margin: 25px 0;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+        line-height: 1.9;
+        margin: 25px auto;
+    }
+
+    .hero-button {
+        padding: 17px 38px;
+        font-size: 20px;
+        margin-top: 20px;
+    }
+
+    .hero-bottom-text {
+        font-size: 15px;
+        margin-top: 65px;
+    }
+
+    .hero-decoration {
+        transform: scale(0.8);
+    }
+
+    .library-section {
+        padding: 65px 6% 45px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+}
